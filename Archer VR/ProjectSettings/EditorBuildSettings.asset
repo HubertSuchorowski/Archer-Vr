@@ -9,5 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 073ee1553ec458d458179c3f4807b67c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 65b05a4e0ae91e94fb5a86f7671ed7ab, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: fcbdad797a50ef94080765580e6d2d77, type: 2}
